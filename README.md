@@ -3,9 +3,7 @@
 **Desenvolvedor Full Stack com foco em back-end** | Ruby on Rails, Python, Node.js e React
  
 Trabalho com APIs REST, integrações entre sistemas e processamento assíncrono. Curso Engenharia de Software na Universidade de Brasília (UnB) e moro em Brasília-DF.
- 
-💼 **Aberto a oportunidades** remotas ou em Brasília.
- 
+  
 <a href="https://www.linkedin.com/in/manoel-felipe-teixeira/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn de Manoel Felipe"></a>
  
 ## Experiência
